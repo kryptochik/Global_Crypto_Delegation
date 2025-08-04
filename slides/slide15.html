@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HK Asia Partner Sponsor - 0,000 - Global Crypto Delegation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body, html {
+            width: 100vw;
+            height: 100vh;
+            overflow-y: auto;
+            overflow-x: hidden;
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+            color: #FFFFFF;
+        }
+        
+        .slide-content {
+            min-height: 100vh;
+            padding: 40px 20px 120px 20px;
+            background: radial-gradient(ellipse at center, rgba(255,215,0,0.05) 0%, rgba(0,0,0,0.8) 70%);
+        }
+        
+        .tier-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .tier-category {
+            font-size: clamp(16px, 4vw, 24px);
+            color: #FFD700;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+        
+        .tier-name {
+            font-size: clamp(28px, 7vw, 56px);
+            font-weight: bold;
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 30px rgba(255,215,0,0.6);
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+        
+        .tier-price {
+            font-size: clamp(32px, 8vw, 64px);
+            font-weight: bold;
+            color: #FFD700;
+            text-shadow: 0 0 40px rgba(255,215,0,0.8);
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+        
+        .benefits-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .benefits-title {
+            font-size: clamp(24px, 6vw, 36px);
+            color: #FFD700;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+        
+        .benefit-item {
+            background: rgba(255,215,0,0.1);
+            border: 2px solid rgba(255,215,0,0.3);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(255,215,0,0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .benefit-item:hover {
+            border-color: rgba(255,215,0,0.6);
+            box-shadow: 0 12px 40px rgba(255,215,0,0.3);
+            transform: translateY(-2px);
+        }
+        
+        .benefit-text {
+            font-size: clamp(16px, 4vw, 20px);
+            line-height: 1.6;
+            color: #FFFFFF;
+        }
+        
+        .includes-previous {
+            background: rgba(0,0,0,0.5);
+            border: 2px solid #FFD700;
+            border-radius: 20px;
+            padding: 20px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        
+        .includes-text {
+            font-size: clamp(14px, 3.5vw, 18px);
+            color: #FFD700;
+            font-weight: bold;
+            font-style: italic;
+        }
+        
+        .cta-section {
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .cta-button {
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            color: #000000;
+            font-size: clamp(18px, 4.5vw, 24px);
+            font-weight: bold;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(255,215,0,0.4);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(255,215,0,0.6);
+        }
+        
+        @media (max-width: 768px) {
+            .slide-content {
+                padding: 30px 15px 100px 15px;
+            }
+            
+            .tier-header {
+                margin-bottom: 30px;
+            }
+            
+            .benefit-item {
+                padding: 20px;
+                margin-bottom: 15px;
+                border-radius: 12px;
+            }
+            
+            .includes-previous {
+                padding: 15px;
+                margin-top: 25px;
+                border-radius: 15px;
+            }
+            
+            .cta-section {
+                margin-top: 30px;
+            }
+            
+            .cta-button {
+                padding: 12px 30px;
+                border-radius: 40px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .slide-content {
+                padding: 25px 10px 90px 10px;
+            }
+            
+            .tier-header {
+                margin-bottom: 25px;
+            }
+            
+            .benefit-item {
+                padding: 18px;
+                margin-bottom: 12px;
+                border-radius: 10px;
+            }
+            
+            .includes-previous {
+                padding: 12px;
+                margin-top: 20px;
+                border-radius: 12px;
+            }
+            
+            .cta-section {
+                margin-top: 25px;
+            }
+            
+            .cta-button {
+                padding: 10px 25px;
+                border-radius: 35px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-content">
+        <div class="tier-header">
+            <div class="tier-category">Physical Delegation</div>
+            <div class="tier-name">🇭🇰 HK Asia Partner Sponsor</div>
+            <div class="tier-price">$50,000</div>
+        </div>
+        
+        <div class="benefits-container">
+            <div class="benefits-title">Exclusive Benefits</div>
+            
+            
+            <div class="benefit-item">
+                <div class="benefit-text">💎 Premium logo placement in PDF + signage</div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-text">🌟 Custom interview or article in Crypto Magazine</div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-text">🚀 Co-host roundtable or dinner in HK/Macao</div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-text">🎯 5 curated investor/enterprise intros</div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-text">🏆 2 delegate passes</div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-text">📱 Sponsor video slide during event</div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-text">🎖️ Quote inclusion in global press release</div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-text">🎬 Post-tour investor lead pack inclusion</div>
+            </div>
+            
+            <div class="includes-previous">
+                <div class="includes-text">
+                    ✨ Includes all previous tier benefits ✨
+                </div>
+            </div>
+            
+            <div class="cta-section">
+                <a href="mailto:info@thebitpoint.io" class="cta-button">🗓️ 🗓️ Reserve Your Tier</a>
+            </div>
+        </div>
+
+        <!-- Footer Logos -->
+        
+    </div>
+</body>
+</html>

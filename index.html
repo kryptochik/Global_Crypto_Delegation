@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Crypto Delegation Hong Kong 2025 - Elite Sponsorship Deck</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body, html {
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+            color: #FFFFFF;
+        }
+        
+        .presentation-container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+        }
+        
+        .slide-frame {
+            width: 100%;
+            height: calc(100vh - 60px);
+            border: none;
+            background: transparent;
+        }
+        
+        .navigation {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(90deg, rgba(0,0,0,0.95) 0%, rgba(26,26,26,0.95) 50%, rgba(0,0,0,0.95) 100%);
+            border-top: 2px solid rgba(255,215,0,0.3);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            padding: 0 20px;
+            z-index: 1000;
+            box-shadow: 0 -5px 20px rgba(0,0,0,0.5);
+        }
+        
+        .nav-button {
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            color: #000000;
+            border: none;
+            border-radius: 25px;
+            padding: 8px 16px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255,215,0,0.3);
+            min-width: 80px;
+        }
+        
+        .nav-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255,215,0,0.5);
+        }
+        
+        .nav-button:active {
+            transform: translateY(0);
+        }
+        
+        .slide-counter {
+            background: rgba(255,215,0,0.2);
+            border: 1px solid rgba(255,215,0,0.5);
+            border-radius: 20px;
+            padding: 8px 16px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #FFD700;
+            min-width: 80px;
+            text-align: center;
+        }
+        
+        .slide-indicator {
+            display: flex;
+            gap: 5px;
+            overflow-x: auto;
+            max-width: 300px;
+            padding: 5px;
+        }
+        
+        .indicator-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255,215,0,0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            flex-shrink: 0;
+        }
+        
+        .indicator-dot.active {
+            background: #FFD700;
+            transform: scale(1.5);
+            box-shadow: 0 0 10px rgba(255,215,0,0.8);
+        }
+        
+        .indicator-dot:hover {
+            background: rgba(255,215,0,0.7);
+            transform: scale(1.2);
+        }
+        
+        @media (max-width: 768px) {
+            .navigation {
+                height: 50px;
+                gap: 10px;
+                padding: 0 15px;
+            }
+            
+            .slide-frame {
+                height: calc(100vh - 50px);
+            }
+            
+            .nav-button {
+                padding: 6px 12px;
+                font-size: 12px;
+                min-width: 60px;
+                border-radius: 20px;
+            }
+            
+            .slide-counter {
+                padding: 6px 12px;
+                font-size: 12px;
+                min-width: 60px;
+                border-radius: 15px;
+            }
+            
+            .slide-indicator {
+                max-width: 200px;
+            }
+            
+            .indicator-dot {
+                width: 6px;
+                height: 6px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .navigation {
+                height: 45px;
+                gap: 8px;
+                padding: 0 10px;
+            }
+            
+            .slide-frame {
+                height: calc(100vh - 45px);
+            }
+            
+            .nav-button {
+                padding: 5px 10px;
+                font-size: 11px;
+                min-width: 50px;
+                border-radius: 18px;
+            }
+            
+            .slide-counter {
+                padding: 5px 10px;
+                font-size: 11px;
+                min-width: 50px;
+                border-radius: 12px;
+            }
+            
+            .slide-indicator {
+                max-width: 150px;
+            }
+            
+            .indicator-dot {
+                width: 5px;
+                height: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="presentation-container">
+        <iframe id="slideFrame" class="slide-frame" src="slides/slide1.html"></iframe>
+        
+        <div class="navigation">
+            <button class="nav-button" onclick="previousSlide()">⬅ Prev</button>
+            <div class="slide-counter">
+                <span id="currentSlide">1</span> / <span id="totalSlides">18</span>
+            </div>
+            <button class="nav-button" onclick="nextSlide()">Next ➡</button>
+            <button class="nav-button" onclick="goToSlide(1)">🏠 Start</button>
+            <div class="slide-indicator" id="slideIndicator"></div>
+        </div>
+    </div>
+
+    <script>
+        let currentSlideIndex = 1;
+        const totalSlides = 18;
+        
+        // Initialize slide indicators
+        function initializeIndicators() {
+            const indicator = document.getElementById('slideIndicator');
+            for (let i = 1; i <= totalSlides; i++) {
+                const dot = document.createElement('div');
+                dot.className = 'indicator-dot';
+                if (i === 1) dot.classList.add('active');
+                dot.onclick = () => goToSlide(i);
+                indicator.appendChild(dot);
+            }
+        }
+        
+        function updateSlideDisplay() {
+            document.getElementById('currentSlide').textContent = currentSlideIndex;
+            document.getElementById('slideFrame').src = `slides/slide${currentSlideIndex}.html`;
+            
+            // Update indicators
+            const dots = document.querySelectorAll('.indicator-dot');
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index + 1 === currentSlideIndex);
+            });
+        }
+        
+        function nextSlide() {
+            if (currentSlideIndex < totalSlides) {
+                currentSlideIndex++;
+                updateSlideDisplay();
+            }
+        }
+        
+        function previousSlide() {
+            if (currentSlideIndex > 1) {
+                currentSlideIndex--;
+                updateSlideDisplay();
+            }
+        }
+        
+        function goToSlide(slideNumber) {
+            if (slideNumber >= 1 && slideNumber <= totalSlides) {
+                currentSlideIndex = slideNumber;
+                updateSlideDisplay();
+            }
+        }
+        
+        // Keyboard navigation
+        document.addEventListener('keydown', function(event) {
+            switch(event.key) {
+                case 'ArrowRight':
+                case ' ':
+                    event.preventDefault();
+                    nextSlide();
+                    break;
+                case 'ArrowLeft':
+                    event.preventDefault();
+                    previousSlide();
+                    break;
+                case 'Home':
+                    event.preventDefault();
+                    goToSlide(1);
+                    break;
+                case 'End':
+                    event.preventDefault();
+                    goToSlide(totalSlides);
+                    break;
+            }
+        });
+        
+        // Touch/swipe support
+        let touchStartX = 0;
+        let touchEndX = 0;
+        
+        document.addEventListener('touchstart', function(event) {
+            touchStartX = event.changedTouches[0].screenX;
+        });
+        
+        document.addEventListener('touchend', function(event) {
+            touchEndX = event.changedTouches[0].screenX;
+            handleSwipe();
+        });
+        
+        function handleSwipe() {
+            const swipeThreshold = 50;
+            const swipeDistance = touchEndX - touchStartX;
+            
+            if (Math.abs(swipeDistance) > swipeThreshold) {
+                if (swipeDistance > 0) {
+                    previousSlide();
+                } else {
+                    nextSlide();
+                }
+            }
+        }
+        
+        // Initialize
+        initializeIndicators();
+        updateSlideDisplay();
+    </script>
+</body>
+</html>
+
